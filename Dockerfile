@@ -1,6 +1,6 @@
 FROM public.ecr.aws/docker/library/node:18
 
-WORKDIR /node-app
+WORKDIR /demo-cicd
 
 COPY package*.json ./
 
